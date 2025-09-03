@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "role": "Frontend Engineer @ Fynally",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Tailwind"
+    ],
+    "bio": "5+ years building delightful UIs. Passionate about mentoring beginners.",
+    "availability": "Mon, Wed, Fri",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Neha Verma",
+    "role": "Data Analyst @ Salaryfy",
+    "skills": [
+      "SQL",
+      "Python",
+      "Power BI"
+    ],
+    "bio": "Helps mentees break into analytics with practical projects.",
+    "availability": "Tue, Thu",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "name": "Karthik Iyer",
+    "role": "Full-Stack Dev @ Anshumat",
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
+    "bio": "Backend-first mentor with a love for clean APIs.",
+    "availability": "Weekend",
+    "rating": 4.6
+  }
+]
